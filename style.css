@@ -1,0 +1,50 @@
+html { cursor: default }
+body, table, th, td { border: 0; color: #000; font-family: Verdana, sans-serif; font-size: 10pt; font-weight: normal; margin: 0; padding: 0; text-align: left; vertical-align: top }
+body { background: #4d718c; padding: 16px 0 }
+a, a:visited { color: #12304f; font-weight: bold; text-decoration: none }
+a:hover { color: #fff }
+fieldset a, .largebox td > a { text-decoration: underline }
+hr { background: #000; border: 0; height: 1px }
+fieldset { border: 1px solid #000; padding: 10px }
+.mainframe { background: #8c9da4; border: 1px solid #000; border-width: 0 1px; margin: 0 auto }
+.mainframe:has(.bracket, .text_bracket) { width: auto }
+.logo { background: linear-gradient(to right, #335a9d calc(100% - 600px), #335a9d00 calc(100% - 400px)), #335a9d url(gfx/logo.png) no-repeat right; height: 125px }
+.logo a { height: 125px !important }
+.side { background: #000 }
+.navigation { background: #8c9da4; border: solid #000; border-width: 8px 0 7px 7px; padding: 0 }
+.content { border-top: 8px solid #000; padding: 8px }
+.vignette { background: #2467d8; padding: 12px 20px }
+.vignette, .vignette a { color: #eaeaea; font-size: 8pt; font-weight: normal }
+.left { float: left }
+.right { float: right }
+.smallbox { width: 150px }
+.smallbox th { background: #6f8794; color: #fff; font-weight: bold; height: 20px; padding: 2px 5px }
+.smallbox td { background: #7e8693; font-size: 8pt; line-height: 1.5; padding: 10px 2px 15px 10px }
+.largebox, .commentbox { background: #a4b3b9; margin-bottom: 10px; width: 599px }
+.largebox th { background: #71899b; color: #fff; font-size: 13pt; font-weight: bold; height: 25px; padding: 2px 10px }
+.largebox td, .commentbox td { line-height: 1.4; padding: 5px }
+.commentbox { border-left: 3px solid #000 }
+.largebox p { margin: 0 }
+.largebox img { vertical-align: middle }
+tr[id]:hover td { background: #8fa3ad }
+.notice { font-style: italic }
+.timestamp { font-size: 8pt; font-weight: bold }
+.heading { font-size: 11pt; font-weight: bold }
+.text_bracket td { font-size: 8pt; line-height: 1.5; padding-right: 6px }
+.text_bracket { background: #a4b3b9 }
+.text_bracket th { font-size: 8pt; font-weight: bold; text-align: center }
+.text_bracket .wo { font-style: italic }
+.bracket { display: flex }
+.round { display: flex; flex-direction: column; width: 124px }
+.round h2 { font-size: 8pt; font-weight: bold; margin: 0 14px 8px 0; text-align: center }
+.slot { align-items: center; display: flex; flex: 1; padding: 3px 0; position: relative }
+.slot::before, .slot::after { content: ""; position: absolute }
+.round + .round .slot::before { border-top: 1px solid #333; left: -7px; top: 50%; width: 7px }
+.round:not(:last-child) .slot::after { border: solid #333; border-width: 1px 1px 0 0; height: 50%; right: 7px; top: 50%; width: 7px }
+.round:not(:last-child) .slot:nth-child(odd)::after { border-width: 0 1px 1px 0; bottom: 50%; top: auto }
+.match { background: #fff; border: 1px solid #55666f; border-radius: 3px; display: block; width: 108px }
+.match span { color: #000; display: block; font-size: 8pt; font-weight: normal; line-height: 19px; overflow: hidden; padding-left: 5px; position: relative }
+.match span + span { border-top: 1px solid #93a3aa }
+.match .winner { background: #bfe0ff; font-weight: bold }
+.match b { background: #0001; border-left: 1px solid #93a3aa; bottom: 0; font-weight: inherit; position: absolute; right: 0; text-align: center; top: 0; width: 20px }
+a.match:hover { border-color: #12305c; box-shadow: 0 0 0 1px #12305c }
